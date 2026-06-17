@@ -1,0 +1,14 @@
+{
+  "packets": [
+    {
+      "company": "Example Company",
+      "role": "Example Role",
+      "job_description": "Paste the target job description here.",
+      "research_notes": "./internet_research_template.md",
+      "base_context": "./background/base_context.md",
+      "resume_template": "./templates/resume-template.docx",
+      "cover_letter_template": "./templates/cover-letter-template.docx",
+      "output_dir": "./generated/example-company-example-role"
+    }
+  ]
+}
