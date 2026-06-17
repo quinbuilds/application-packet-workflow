@@ -27,7 +27,7 @@ Add degrees, certificates, licenses, publications, talks, or portfolio items tha
 
 ## Skills
 
-Add tools, methods, programming languages, domain skills, collaboration strengths, and writing/communication strengths.
+Add tools, methods, role-specific skills, collaboration strengths, and writing/communication strengths.
 
 ## Claim Boundaries
 

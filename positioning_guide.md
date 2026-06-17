@@ -1,6 +1,6 @@
 # Replaceable Positioning Guide
 
-This sample guide shows where domain-specific positioning belongs. Replace it with the new user's field, role type, and claim boundaries.
+This sample guide shows where role-specific positioning belongs. Replace it with the new user's target roles, industry context, strengths, and claim boundaries.
 
 ## Positioning Principles
 
@@ -11,14 +11,14 @@ This sample guide shows where domain-specific positioning belongs. Replace it wi
 
 ## Drafting Guardrails
 
-- Do not invent credentials, employers, publications, degrees, tools, or regulated responsibilities.
+- Do not invent credentials, employers, publications, degrees, tools, responsibilities, or outcomes.
 - Do not imply hands-on ownership where the user only supported, coordinated, researched, or reviewed.
 - Do not include private, sensitive, or unrelated personal context.
 
 ## Useful Framing Slots
 
-- Domain fluency:
+- Role or industry fluency:
 - Cross-functional collaboration:
 - Documentation and quality mindset:
-- Product, science, policy, or operational judgment:
+- Product, service, operational, creative, analytical, or customer judgment:
 - Learning velocity:

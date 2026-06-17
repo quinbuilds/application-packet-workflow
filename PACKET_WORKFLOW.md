@@ -21,8 +21,9 @@ Optional:
 1. Copy `./packet_specs.sample.json` to a target-specific spec file.
 2. Replace the placeholder values in the copied spec.
 3. Confirm `./background/base_context.md` reflects the current user.
-4. Confirm `./templates/resume-template.docx` and `./templates/cover-letter-template.docx` are the user's preferred styles.
-5. Run:
+4. Confirm `./positioning_guide.md` reflects the target role type and the user's claim boundaries.
+5. Confirm `./templates/resume-template.docx` and `./templates/cover-letter-template.docx` are the user's preferred styles.
+6. Run:
 
 ```powershell
 python .\packet_workflow.py doctor --spec .\packet_specs.sample.json
@@ -39,6 +40,14 @@ All assets in specs and documentation should use paths relative to this reposito
 - `./internet_research_template.md`
 
 Avoid absolute local paths, machine-specific drive letters, and personal cache directories.
+
+## Generate A Safe First Example
+
+If a new user wants an example before using real materials, prompt them for fictional or public-domain inputs:
+
+```text
+Let's create a safe example packet before using private materials. Please provide a fictional company, fictional role, generic candidate profile, and any boundaries for what should not be included. I will generate example content for ./background/base_context.md, ./positioning_guide.md, ./internet_research_template.md, and a copied spec based on ./packet_specs.sample.json using only relative paths.
+```
 
 ## Review Gate
 

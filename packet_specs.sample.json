@@ -1,14 +1,14 @@
 {
   "packets": [
     {
-      "company": "Example Company",
-      "role": "Example Role",
-      "job_description": "Paste the target job description here.",
+      "company": "Sample Organization",
+      "role": "Sample Role",
+      "job_description": "Paste a fictional, public, or user-supplied target job description here.",
       "research_notes": "./internet_research_template.md",
       "base_context": "./background/base_context.md",
       "resume_template": "./templates/resume-template.docx",
       "cover_letter_template": "./templates/cover-letter-template.docx",
-      "output_dir": "./generated/example-company-example-role"
+      "output_dir": "./generated/sample-organization-sample-role"
     }
   ]
 }

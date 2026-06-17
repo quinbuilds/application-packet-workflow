@@ -10,13 +10,13 @@ Use `./internet_research_template.md` to capture concise, source-aware notes:
 
 - company mission and product context
 - role priorities
-- relevant domain language
+- relevant role or industry language
 - hiring manager or team signals, if public and appropriate
 - risks, constraints, and claims to avoid
 
 ## 3. Positioning
 
-Use `./regulatory_cmc_positioning_guide.md` only as a replaceable example. Adapt it or replace it with the user's domain framing.
+Use `./positioning_guide.md` only as a replaceable example. Adapt it or replace it with the user's role, industry, and claim boundaries.
 
 ## 4. Drafting
 

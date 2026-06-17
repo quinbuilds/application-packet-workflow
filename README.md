@@ -14,7 +14,7 @@ This shareable base contains workflow instructions, a CLI script, sample specs, 
 - `./setup_packet_workflow.ps1`: Optional Windows setup helper.
 - `./use_workspace_tools.ps1`: Optional helper that adds local tools to `PATH` for the current PowerShell session.
 - `./internet_research_template.md`: Compact research artifact template.
-- `./regulatory_cmc_positioning_guide.md`: Replaceable base positioning guide.
+- `./positioning_guide.md`: Replaceable base positioning guide.
 - `./templates/resume-template.docx`: Placeholder editable resume template.
 - `./templates/cover-letter-template.docx`: Placeholder editable cover-letter template.
 - `./background/base_context.md`: Replaceable background context prompt.
@@ -29,7 +29,7 @@ Ask for:
 - Current resume template or styled source resume to replace `./templates/resume-template.docx`.
 - Current cover-letter template or styled source cover letter to replace `./templates/cover-letter-template.docx`.
 - Base resume facts, career history, education, skills, and claim boundaries to update `./background/base_context.md`.
-- Positioning rules or domain-specific framing to update `./regulatory_cmc_positioning_guide.md`.
+- Positioning rules or role-specific framing to update `./positioning_guide.md`.
 - Target job description text to put in `./packet_specs.sample.json` or a copied spec file.
 - Company or role research notes using `./internet_research_template.md`.
 - Any private details that should never appear in generated drafts.
@@ -40,10 +40,16 @@ Useful first prompt:
 I can build this from the Application Packet Workflow. Please provide your current styled resume template for ./templates/resume-template.docx, your cover-letter template for ./templates/cover-letter-template.docx, your base career context for ./background/base_context.md, and the target job description/research notes for a copied packet spec based on ./packet_specs.sample.json. Tell me any claims, companies, dates, contact details, or private facts that should not appear in shared drafts.
 ```
 
+Useful prompt to generate a first example:
+
+```text
+Please help me create a safe first example for this workflow. Ask me for a fictional or public-domain target role, a generic candidate profile, and any boundaries for what should not be included. Then generate example content for ./background/base_context.md, ./positioning_guide.md, ./internet_research_template.md, and a copied packet spec based on ./packet_specs.sample.json. Keep the example generic, avoid real private information, and use only relative paths.
+```
+
 ## Basic Use
 
 1. Replace `./templates/resume-template.docx` and `./templates/cover-letter-template.docx` with the new user's templates.
-2. Update `./background/base_context.md` and `./regulatory_cmc_positioning_guide.md`.
+2. Update `./background/base_context.md` and `./positioning_guide.md`.
 3. Copy `./packet_specs.sample.json` to a new spec file and fill in the target role fields.
 4. Run:
 
