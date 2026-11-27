@@ -1,37 +1,24 @@
 # Application Packet Procedure
 
-## 1. Intake
+## 1. Intake and prior examples
 
-Collect the target role, job description, company context, current templates, and base background. Prompt for updated materials before drafting for a new user.
+Read the actual job description, relevant correspondence, current career facts, and the preferred styled templates. Identify required responsibilities, role level, and evidence the candidate can substantiate. If you maintain a private index of prior packets, retrieve a few relevant resume and cover-letter examples by role, seniority, and evidence type. Read the examples themselves. Use them for structure and phrasing patterns, and resolve any conflict in favor of newer verified facts and the user's explicit corrections.
 
-## 2. Research
+## 2. Research and positioning
 
-Use `./internet_research_template.md` to capture concise, source-aware notes:
+Use current official sources to write one role-relevant takeaway, one to three supporting facts, and their implications for the application. Record the date, source links, and any detail to leave out. Use [the research template](internet_research_template.md).
 
-- company mission and product context
-- role priorities
-- relevant role or industry language
-- hiring manager or team signals, if public and appropriate
-- risks, constraints, and claims to avoid
+Select work history for the target role. Keep dates accurate, preserve intentional omissions in the tailored resume, and give the full history for periods where an application form requests it. Distinguish transferable experience from direct experience when describing tenure and fit.
 
-## 3. Positioning
+## 3. Draft and review twice
 
-Use `./positioning_guide.md` only as a replaceable example. Adapt it or replace it with the user's role, industry, and claim boundaries.
+1. **Evidence and argument.** Read the draft independently against the job description, verified career facts, selected prior examples, and research. Check that the opening identifies a relevant contribution, the examples support it, and each paragraph earns its place. Revise any weak or unsupported points.
+2. **Hiring reader.** Read the revised packet as the intended reader. Bring the strongest evidence forward, simplify overloaded sentences, and remove repetition or generic company commentary. Log the issues actually found and revisions actually made.
 
-## 4. Drafting
+Freeze the reviewed prose before layout. If formatting calls for a substantive wording change, return to content review before exporting again.
 
-Run `./packet_workflow.py` from the repository root. The script copies editable templates and creates a packet notes file for each entry in the spec.
+## 4. Export and inspect
 
-## 5. Quality Control
+Export through Word using the [CLI](PACKET_WORKFLOW.md). Compare the PDFs with the reviewed drafts and inspect every page visually. Check alignment, font rendering, section order, bullet styles, and clipping. Look for orphaned headings, unexpected blank pages, and excessive white space around forced page breaks. Fix the DOCX and repeat the export and visual review when necessary.
 
-Review the packet for:
-
-- accurate claims
-- no personal details from another user
-- no absolute paths
-- no generated cache files
-- no stale company-specific outputs
-
-## 6. Sharing
-
-Share the workflow repository/folder by default. Share generated packet outputs only when they were intentionally created for the recipient.
+Retain the separate resume and cover letter in DOCX and PDF, alongside the job description and research notes. If the application offers only a resume upload and the employer allows a cover letter there, verify the resume-first combined PDF includes both documents and fits the upload limit.

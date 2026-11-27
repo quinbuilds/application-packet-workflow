@@ -2,13 +2,36 @@
   "packets": [
     {
       "company": "Sample Organization",
-      "role": "Sample Role",
-      "job_description": "Paste a fictional, public, or user-supplied target job description here.",
-      "research_notes": "./internet_research_template.md",
-      "base_context": "./background/base_context.md",
+      "role": "Documentation Coordinator",
+      "job_description": "Fictional role coordinating documentation updates and tracking review handoffs.",
+      "research_notes": "./examples/sample-role-research.md",
+      "base_context": "./examples/sample-career-context.md",
       "resume_template": "./templates/resume-template.docx",
       "cover_letter_template": "./templates/cover-letter-template.docx",
-      "output_dir": "./generated/sample-organization-sample-role"
+      "output_dir": "./generated/sample-organization-documentation-coordinator",
+      "draft_edits": {
+        "resume": {
+          "0": [{"run": 0, "before": "[Name]\t[Header]", "text": "Alex Example\tDocumentation Coordinator"}],
+          "1": [{"run": 0, "before": "[email] | [LinkedIn] | [phone/location optional]", "text": "alex@example.invalid"}],
+          "3": [{"run": 0, "before": "Replace with a concise, evidence-backed summary tailored to the target role.", "text": "Documentation coordinator experienced in organizing revisions and tracking cross-team reviews."}],
+          "5": [{"run": 0, "before": "[Role] | [Organization] | [Dates]", "text": "Documentation Assistant | Example Workshop | 2023–2025"}],
+          "6": [{"run": 0, "before": "Add evidence-backed bullet tailored to the target role.", "text": "Maintained a shared register of document owners, review dates, and open decisions."}],
+          "7": [{"run": 0, "before": "Add evidence-backed bullet tailored to the target role.", "text": "Consolidated reviewer feedback and tracked revisions through sign-off."}],
+          "9": [{"run": 0, "before": "[Degree or credential] | [Institution]", "text": "Certificate in Technical Writing | Example College"}],
+          "11": [{"run": 0, "before": "[Skill group]: [skills]", "text": "Documentation: revision tracking, editing, review coordination"}]
+        },
+        "cover-letter": {
+          "0": [{"run": 0, "before": "[Name]\t[Header]", "text": "Alex Example\tDocumentation Coordinator"}],
+          "1": [{"run": 0, "before": "[email] | [LinkedIn] | [phone/location optional]", "text": "alex@example.invalid"}],
+          "2": [{"run": 0, "before": "[Date]", "text": "January 15, 2026"}],
+          "3": [{"run": 0, "before": "[Hiring team]", "text": "Hiring Team"}],
+          "4": [{"run": 0, "before": "[Company]", "text": "Sample Organization"}],
+          "6": [{"run": 0, "before": "Replace this paragraph with a role-specific opening grounded in the job description and company context.", "text": "I am applying for the Documentation Coordinator role. At Example Workshop, I supported document updates from initial review through sign-off."}],
+          "7": [{"run": 0, "before": "Replace this paragraph with 2-3 evidence-backed examples from the user base context.", "text": "I maintained a shared register of owners, review dates, and open decisions. I also consolidated reviewer feedback so document owners could see what needed revision before sign-off."}],
+          "8": [{"run": 0, "before": "Replace this paragraph with a concise close that reiterates fit and interest without overclaiming.", "text": "I would welcome the opportunity to bring that approach to your documentation team."}],
+          "10": [{"run": 0, "before": "[Name]", "text": "Alex Example"}]
+        }
+      }
     }
   ]
 }

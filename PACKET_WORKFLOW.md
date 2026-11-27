@@ -1,59 +1,28 @@
 # Packet Workflow
 
-This workflow turns a target job description and current user context into a resume/cover-letter packet while preserving relative paths and avoiding private cache/output state.
-
 ## Setup
 
 ```powershell
 python -m venv .\.venv
 .\.venv\Scripts\Activate.ps1
-pip install -r .\requirements-packet-workflow.txt
+python -m pip install -r .\requirements-packet-workflow.txt
 ```
 
-Optional:
+## Start a packet
+
+1. Put current background, preferred templates, and research notes in `private/`.
+2. Copy `packet_specs.sample.json` into `private/` and fill in the actual role and job description. All paths inside the spec and the path passed to `--spec` are relative to the repository root.
+3. Draft and complete the two content-review passes in the [procedure](application_packet_procedure.md).
+4. Add reviewed edits to the spec or edit the copied Word documents directly.
 
 ```powershell
-.\setup_packet_workflow.ps1
+python .\packet_workflow.py doctor --spec private/packet.json
+python .\packet_workflow.py build --spec private/packet.json
+python .\packet_workflow.py export --spec private/packet.json
 ```
 
-## Standard Run
+Omit `draft_edits` to start with exact template copies. To populate a template from a spec, use the `resume` and `cover-letter` keys in `draft_edits`. Under each key, map zero-based body paragraph indexes to lists of run edits. Each edit gives a zero-based `run` number, its exact current text in `before`, and the replacement in `text`. The builder checks the original text so changes to template structure fail before a draft is saved. Editing individual runs retains their styling and paragraph formatting. Use Word directly for headers, tables, and more extensive layout revisions.
 
-1. Copy `./packet_specs.sample.json` to a target-specific spec file.
-2. Replace the placeholder values in the copied spec.
-3. Confirm `./background/base_context.md` reflects the current user.
-4. Confirm `./positioning_guide.md` reflects the target role type and the user's claim boundaries.
-5. Confirm `./templates/resume-template.docx` and `./templates/cover-letter-template.docx` are the user's preferred styles.
-6. Run:
+Each packet gets a dedicated directory under `generated/`. Set a new `output_dir` for a rebuild so earlier drafts and manual edits remain available. Export reads the current DOCX files from that directory. It creates separate PDFs and writes a PNG of each page to `_pdf_review/` after checking for pages with no extractable text.
 
-```powershell
-python .\packet_workflow.py doctor --spec .\packet_specs.sample.json
-python .\packet_workflow.py build --spec .\packet_specs.sample.json
-```
-
-## Relative Path Rule
-
-All assets in specs and documentation should use paths relative to this repository root, for example:
-
-- `./templates/resume-template.docx`
-- `./templates/cover-letter-template.docx`
-- `./background/base_context.md`
-- `./internet_research_template.md`
-
-Avoid absolute local paths, machine-specific drive letters, and personal cache directories.
-
-## Generate A Safe First Example
-
-If a new user wants an example before using real materials, prompt them for fictional or public-domain inputs:
-
-```text
-Let's create a safe example packet before using private materials. Please provide a fictional company, fictional role, generic candidate profile, and any boundaries for what should not be included. I will generate example content for ./background/base_context.md, ./positioning_guide.md, ./internet_research_template.md, and a copied spec based on ./packet_specs.sample.json using only relative paths.
-```
-
-## Review Gate
-
-Before sharing generated drafts, check:
-
-- Does every claim come from `./background/base_context.md`, the user's supplied materials, or target research?
-- Are placeholders removed?
-- Are private notes, cache paths, and local usernames absent?
-- Are generated outputs intentionally included, or should only the workflow be shared?
+Use `export --combine` for a form that needs one attachment. The combined PDF puts the resume first and preserves both separate PDFs. After changing either DOCX, re-export with `--combine` if you plan to use a combined attachment. Check the employer's instructions and file-size limit before submitting.

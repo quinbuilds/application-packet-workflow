@@ -15,3 +15,5 @@ background/application_repository/text_cache/
 *.pdf
 *.tmp
 ~$*.docx
+
+private/
